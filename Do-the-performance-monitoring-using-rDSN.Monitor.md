@@ -10,7 +10,7 @@ Before all, I assume you have already successfully launched `rDSN.Monitor`.
 
 #### Node Utility Overview
 ![](https://raw.githubusercontent.com/mcfatealan/rDSN.Screenshots/master/main.png)
-Path: `Ovewview`
+Path: `Overview`
 
 From the main page you could see the system utility at this moment, like cpu usage and memory usage, all the values are updated dynamically. You could check if the system is in the normal state.
 
