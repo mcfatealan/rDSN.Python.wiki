@@ -28,7 +28,9 @@ Path: `Beta` - `Table`
 
 Path: `Beta` - `Breakdown`
 
-For some specific task, `Breakdown` shows time spending on each period.  
+For some specific task, `Breakdown` shows time spending on each period. For example, in this graph you could see the client queue time takes much of total time. 
+
+In this section you could also see task calling graphs and tasks sharing the same thread (may have resource conflicts).
 
 **Note that for rpc task across machines, the breaking-down could be wrong since it by default uses data from one machine. You should connect to another machine to get the real breakdown.**
 
