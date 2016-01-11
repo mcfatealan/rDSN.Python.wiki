@@ -2,9 +2,6 @@ This is a simple guide of how to use `rDSN.Monitor` to do the performance monito
 
 ***
 
-### What is rDSN.Monitor and how to install it?
-Please see [here](https://github.com/Microsoft/rDSN/wiki/Enable-rDSN.Monitor-for-your-App) for detailed information.
-
 ### Let's start!
 
 Before all, I assume you have already successfully launched `rDSN.Monitor`.
@@ -19,6 +16,35 @@ From the main page you could see the system utility at this moment, like cpu usa
 
 Note that the `Solution Wizard` hasn't been finished yet. It will be updated later :D 
 
+#### Table
+![](https://raw.githubusercontent.com/mcfatealan/rDSN.Screenshots/master/table.png)
+
+Path: `Beta` - `Table`
+
+`Table` lists all task latency and timeout data, you could get an overview of current state. Check which task is experiencing timeouts.
+
+#### Breakdown
+![](https://raw.githubusercontent.com/mcfatealan/rDSN.Screenshots/master/breakdown.png)
+
+Path: `Beta` - `Breakdown`
+
+For some specific task, `Breakdown` shows time spending on each period.  
+
+**Note that for rpc task across machines, the breaking-down could be wrong since it by default uses data from one machine. You should connect to another machine to get the real breakdown.**
+
+#### Sample
+Path: `Beta` - `Sample`
+
+**This function is removed temporarily.**
+
+**Note that for rpc task across machines, the samples might miss half since it by default uses data from one machine. You should connect to another machine to get the full data.**
+
+#### Queue
+
+Path: `Beta` - `Queue`
+
+In the normal situations, queue length should be within a very limited range. However, sometimes the queue length will become abnormally long, which comes along with task timeouts. You could check which queue is experiencing jams here.
+
 #### Analyzer
 ![](https://raw.githubusercontent.com/mcfatealan/rDSN.Screenshots/master/analyzer1.png)
 
@@ -31,8 +57,6 @@ Path: `Tool` - `Analyzer`
 ![](https://raw.githubusercontent.com/mcfatealan/rDSN.Screenshots/master/analyzer3.png)
 
 Also you could save and load your counter combinations later.
-
-
 
 
 #### App Folder
